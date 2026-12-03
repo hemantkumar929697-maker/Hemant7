@@ -1,0 +1,6 @@
+{
+  "name": "AURELIA LUXE",
+  "description": "AURELIA LUXE — Bespoke High Jewellery Atelier & Luxury Fine Jewellery Boutique in 22K Gold, Certified Diamonds, and Sterling Silver.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
